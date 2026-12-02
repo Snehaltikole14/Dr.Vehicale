@@ -17,6 +17,13 @@ pathname.startsWith("/admin");
 
 return (
   <html lang="en" style={{ colorScheme: "light" }}>
+   <head>
+    <link
+      rel="icon"
+      href="/logo.png"
+      type="image/png"
+    />
+  </head>
     <body
       className={`${
         !hideHeader ? "pt-[70px]" : "pt-0"
