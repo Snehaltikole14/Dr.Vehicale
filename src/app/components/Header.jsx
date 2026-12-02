@@ -50,12 +50,13 @@ export default function Header() {
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3 cursor-pointer">
           <Image
-            src="/logo.png"
-            alt="Dr. Vehicle Care Logo"
-            width={50}
-            height={50}
-            className=""
-          />
+  src="/logo.png"
+  alt="Dr Vehicle Care Logo"
+  width={50}
+  height={50}
+  priority
+  className="h-12 w-12 object-contain"
+/>
           <h1 className="text-black font-extrabold text-2xl hover:text-cyan-500 transition">
             Dr. Vehicle Care
           </h1>
