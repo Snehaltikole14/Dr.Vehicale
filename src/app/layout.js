@@ -31,7 +31,7 @@ return (
             "@type": "Organization",
             name: "Dr Vehicle Care",
             url: "https://www.drvehiclecare.com",
-            logo: "https://www.drvehiclecare.com/favicon.png",
+            logo: "https://www.drvehiclecare.com/logo.png",
           }),
         }}
       />
